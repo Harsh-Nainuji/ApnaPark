@@ -1,0 +1,398 @@
+2025-12-27T06:24:37.271Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }[0m
+2025-12-27T06:24:37.371Z - LOG: Server running on port 5000
+2025-12-27T06:24:38.266Z - LOG: MongoDB connected
+2025-12-27T06:24:56.355Z - LOG: Request body: [object Object]
+2025-12-27T06:24:56.356Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-27T06:24:56.356Z - LOG: Step 1: Finding parking...
+2025-12-27T06:24:56.429Z - LOG: Step 2: Parking found: GSRTC
+2025-12-27T06:24:56.429Z - LOG: Step 3: Finding user...
+2025-12-27T06:24:56.486Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-27T06:24:56.487Z - LOG: Step 5: Updating user details...
+2025-12-27T06:24:56.556Z - LOG: Step 6: User updated
+2025-12-27T06:24:56.557Z - LOG: Step 7: Checking availability...
+2025-12-27T06:24:56.617Z - LOG: Available slots: 36 Booked slots: 6 Requested slots: 1
+2025-12-27T06:24:56.618Z - LOG: Step 8: Slots available
+2025-12-27T06:24:56.618Z - LOG: Step 9: Creating booking...
+2025-12-27T06:24:56.681Z - LOG: Step 10: Booking created: 694f7bb832a53a4051658566
+2025-12-27T06:24:56.681Z - LOG: Step 11: Creating Razorpay order...
+2025-12-27T06:24:56.681Z - LOG: Amount: 36900 Price: 369 Slots: 1
+2025-12-27T06:24:56.682Z - LOG: Razorpay options: [object Object]
+2025-12-27T06:24:56.976Z - LOG: Step 12: Razorpay order created: order_RwXHzEgQpPlqCR
+2025-12-27T06:24:56.976Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-27T06:24:57.038Z - LOG: Step 14: PaymentTransaction created
+2025-12-27T06:24:57.038Z - LOG: Step 15: Sending response...
+2025-12-27T06:31:58.053Z - LOG: Request body: [object Object]
+2025-12-27T06:31:58.054Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-27T06:31:58.054Z - LOG: Step 1: Finding parking...
+2025-12-27T06:31:58.114Z - LOG: Step 2: Parking found: Aayeduc hostile 
+2025-12-27T06:31:58.114Z - LOG: Step 3: Finding user...
+2025-12-27T06:31:58.172Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-27T06:31:58.172Z - LOG: Step 5: Updating user details...
+2025-12-27T06:31:58.238Z - LOG: Step 6: User updated
+2025-12-27T06:31:58.239Z - LOG: Step 7: Checking availability...
+2025-12-27T06:31:58.293Z - LOG: Available slots: 25 Booked slots: 7 Requested slots: 1
+2025-12-27T06:31:58.294Z - LOG: Step 8: Slots available
+2025-12-27T06:31:58.294Z - LOG: Step 9: Creating booking...
+2025-12-27T06:31:58.347Z - LOG: Step 10: Booking created: 694f7d5e32a53a4051658570
+2025-12-27T06:31:58.348Z - LOG: Step 11: Creating Razorpay order...
+2025-12-27T06:31:58.348Z - LOG: Amount: 6600 Price: 66 Slots: 1
+2025-12-27T06:31:58.349Z - LOG: Razorpay options: [object Object]
+2025-12-27T06:31:58.579Z - LOG: Step 12: Razorpay order created: order_RwXPPRr9aD37CZ
+2025-12-27T06:31:58.579Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-27T06:31:58.637Z - LOG: Step 14: PaymentTransaction created
+2025-12-27T06:31:58.638Z - LOG: Step 15: Sending response...
+2025-12-27T06:33:24.959Z - LOG: Request body: [object Object]
+2025-12-27T06:33:24.959Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-27T06:33:24.959Z - LOG: Step 1: Finding parking...
+2025-12-27T06:33:25.027Z - LOG: Step 2: Parking found: Aayeduc hostile 
+2025-12-27T06:33:25.027Z - LOG: Step 3: Finding user...
+2025-12-27T06:33:25.076Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-27T06:33:25.076Z - LOG: Step 5: Updating user details...
+2025-12-27T06:33:25.127Z - LOG: Step 6: User updated
+2025-12-27T06:33:25.128Z - LOG: Step 7: Checking availability...
+2025-12-27T06:33:25.194Z - LOG: Available slots: 25 Booked slots: 8 Requested slots: 1
+2025-12-27T06:33:25.195Z - LOG: Step 8: Slots available
+2025-12-27T06:33:25.195Z - LOG: Step 9: Creating booking...
+2025-12-27T06:33:25.250Z - LOG: Step 10: Booking created: 694f7db532a53a4051658578
+2025-12-27T06:33:25.250Z - LOG: Step 11: Creating Razorpay order...
+2025-12-27T06:33:25.251Z - LOG: Amount: 6600 Price: 66 Slots: 1
+2025-12-27T06:33:25.251Z - LOG: Razorpay options: [object Object]
+2025-12-27T06:33:25.552Z - LOG: Step 12: Razorpay order created: order_RwXQwL43dPZHkD
+2025-12-27T06:33:25.553Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-27T06:33:25.613Z - LOG: Step 14: PaymentTransaction created
+2025-12-27T06:33:25.613Z - LOG: Step 15: Sending response...
+2025-12-27T06:35:09.164Z - LOG: Request body: [object Object]
+2025-12-27T06:35:09.164Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-27T06:35:09.165Z - LOG: Step 1: Finding parking...
+2025-12-27T06:35:09.244Z - LOG: Step 2: Parking found: Aayeduc hostile 
+2025-12-27T06:35:09.244Z - LOG: Step 3: Finding user...
+2025-12-27T06:35:09.290Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-27T06:35:09.291Z - LOG: Step 5: Updating user details...
+2025-12-27T06:35:09.339Z - LOG: Step 6: User updated
+2025-12-27T06:35:09.339Z - LOG: Step 7: Checking availability...
+2025-12-27T06:35:09.395Z - LOG: Available slots: 25 Booked slots: 9 Requested slots: 1
+2025-12-27T06:35:09.396Z - LOG: Step 8: Slots available
+2025-12-27T06:35:09.396Z - LOG: Step 9: Creating booking...
+2025-12-27T06:35:09.461Z - LOG: Step 10: Booking created: 694f7e1d32a53a4051658582
+2025-12-27T06:35:09.461Z - LOG: Step 11: Creating Razorpay order...
+2025-12-27T06:35:09.461Z - LOG: Amount: 6600 Price: 66 Slots: 1
+2025-12-27T06:35:09.462Z - LOG: Razorpay options: [object Object]
+2025-12-27T06:35:09.731Z - LOG: Step 12: Razorpay order created: order_RwXSm5sxiIzn3c
+2025-12-27T06:35:09.732Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-27T06:35:09.781Z - LOG: Step 14: PaymentTransaction created
+2025-12-27T06:35:09.782Z - LOG: Step 15: Sending response...
+2025-12-28T09:37:01.200Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: 📡 add observability to secrets: https://dotenvx.com/ops[0m
+2025-12-28T09:37:01.371Z - LOG: Server running on port 5000
+2025-12-28T09:37:02.196Z - LOG: MongoDB connected
+2025-12-28T09:38:26.167Z - LOG: Request body: [object Object]
+2025-12-28T09:38:26.167Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-28T09:38:26.167Z - LOG: Step 1: Finding parking...
+2025-12-28T09:38:26.248Z - LOG: Step 2: Parking found: GSRTC
+2025-12-28T09:38:26.249Z - LOG: Step 3: Finding user...
+2025-12-28T09:38:26.338Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-28T09:38:26.339Z - LOG: Step 5: Updating user details...
+2025-12-28T09:38:26.426Z - LOG: Step 6: User updated
+2025-12-28T09:38:26.426Z - LOG: Step 7: Checking availability...
+2025-12-28T09:38:26.500Z - LOG: Available slots: 36 Booked slots: 7 Requested slots: 1
+2025-12-28T09:38:26.501Z - LOG: Step 8: Slots available
+2025-12-28T09:38:26.501Z - LOG: Step 9: Creating booking...
+2025-12-28T09:38:26.568Z - LOG: Step 10: Booking created: 6950fa92010c1a471d16d8c7
+2025-12-28T09:38:26.568Z - LOG: Step 11: Creating Razorpay order...
+2025-12-28T09:38:26.569Z - LOG: Amount: 36900 Price: 369 Slots: 1
+2025-12-28T09:38:26.569Z - LOG: Razorpay options: [object Object]
+2025-12-28T09:38:28.496Z - LOG: Step 12: Razorpay order created: order_Rwz7Wdvnx8SvKy
+2025-12-28T09:38:28.497Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-28T09:38:28.571Z - LOG: Step 14: PaymentTransaction created
+2025-12-28T09:38:28.571Z - LOG: Step 15: Sending response...
+2025-12-28T09:38:31.284Z - LOG: === PAYMENT VERIFICATION START ===
+2025-12-28T09:38:31.285Z - LOG: Request body: [object Object]
+2025-12-28T09:38:31.286Z - LOG: Using mock payment verification
+2025-12-28T09:38:31.286Z - LOG: Finding PaymentTransaction with razorpayOrderId: order_Rwz7Wdvnx8SvKy
+2025-12-28T09:38:31.409Z - LOG: PaymentTransaction found: 6950fa94010c1a471d16d8c9
+2025-12-28T09:38:31.409Z - LOG: Updating payment status...
+2025-12-28T09:38:31.467Z - LOG: Finding booking: 6950fa92010c1a471d16d8c7
+2025-12-28T09:38:31.589Z - LOG: Booking updated to active
+2025-12-28T09:38:31.589Z - LOG: Updating parking slots...
+2025-12-28T09:38:31.731Z - LOG: Parking slots updated
+2025-12-28T09:38:31.732Z - LOG: === PAYMENT VERIFICATION SUCCESS ===
+2025-12-28T13:51:37.196Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild[0m
+2025-12-28T13:51:37.483Z - LOG: Server running on port 5000
+2025-12-28T13:51:38.518Z - LOG: MongoDB connected
+2025-12-28T13:58:36.675Z - ERROR: Dashboard error: StrictPopulateError: Cannot populate path `payment` because it is not in your schema. Set the `strictPopulate` option to false to override.
+2025-12-28T13:58:57.722Z - LOG: Request body: [object Object]
+2025-12-28T13:58:57.723Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-28T13:58:57.723Z - LOG: Step 1: Finding parking...
+2025-12-28T13:58:57.796Z - LOG: Step 2: Parking found: GSRTC
+2025-12-28T13:58:57.796Z - LOG: Step 3: Finding user...
+2025-12-28T13:58:57.875Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-28T13:58:57.876Z - LOG: Step 5: Updating user details...
+2025-12-28T13:58:57.950Z - LOG: Step 6: User updated
+2025-12-28T13:58:57.951Z - LOG: Step 7: Checking availability...
+2025-12-28T13:58:58.010Z - LOG: Available slots: 36 Booked slots: 8 Requested slots: 1
+2025-12-28T13:58:58.011Z - LOG: Step 8: Slots available
+2025-12-28T13:58:58.011Z - LOG: Step 9: Creating booking...
+2025-12-28T13:58:58.107Z - LOG: Step 10: Booking created: 695137a2f6575d13a82a70e7
+2025-12-28T13:58:58.107Z - LOG: Step 11: Creating Razorpay order...
+2025-12-28T13:58:58.108Z - LOG: Amount: 36900 Price: 369 Slots: 1
+2025-12-28T13:58:58.109Z - LOG: Razorpay options: [object Object]
+2025-12-28T13:58:59.089Z - LOG: Step 12: Razorpay order created: order_Rx3Yi8gyo7dcHj
+2025-12-28T13:58:59.090Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-28T13:58:59.163Z - LOG: Step 14: PaymentTransaction created
+2025-12-28T13:58:59.163Z - LOG: Step 15: Sending response...
+2025-12-28T13:59:04.697Z - LOG: === PAYMENT VERIFICATION START ===
+2025-12-28T13:59:04.698Z - LOG: Request body: [object Object]
+2025-12-28T13:59:04.698Z - LOG: Using mock payment verification
+2025-12-28T13:59:04.698Z - LOG: Finding PaymentTransaction with razorpayOrderId: order_Rx3Yi8gyo7dcHj
+2025-12-28T13:59:04.831Z - LOG: PaymentTransaction found: 695137a3f6575d13a82a70e9
+2025-12-28T13:59:04.831Z - LOG: Updating payment status...
+2025-12-28T13:59:04.909Z - LOG: Finding booking: 695137a2f6575d13a82a70e7
+2025-12-28T13:59:05.046Z - LOG: Booking updated to active
+2025-12-28T13:59:05.046Z - LOG: Updating parking slots...
+2025-12-28T13:59:05.175Z - LOG: Parking slots updated
+2025-12-28T13:59:05.176Z - LOG: === PAYMENT VERIFICATION SUCCESS ===
+2025-12-28T13:59:19.678Z - ERROR: Dashboard error: StrictPopulateError: Cannot populate path `payment` because it is not in your schema. Set the `strictPopulate` option to false to override.
+2025-12-28T14:11:22.972Z - ERROR: Dashboard error: StrictPopulateError: Cannot populate path `payment` because it is not in your schema. Set the `strictPopulate` option to false to override.
+2025-12-28T14:11:39.106Z - LOG: Request body: [object Object]
+2025-12-28T14:11:39.107Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-28T14:11:39.107Z - LOG: Step 1: Finding parking...
+2025-12-28T14:11:39.175Z - LOG: Step 2: Parking found: Aayeduc hostile 
+2025-12-28T14:11:39.175Z - LOG: Step 3: Finding user...
+2025-12-28T14:11:39.241Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-28T14:11:39.241Z - LOG: Step 5: Updating user details...
+2025-12-28T14:11:39.296Z - LOG: Step 6: User updated
+2025-12-28T14:11:39.296Z - LOG: Step 7: Checking availability...
+2025-12-28T14:11:39.387Z - LOG: Available slots: 25 Booked slots: 10 Requested slots: 1
+2025-12-28T14:11:39.397Z - LOG: Step 8: Slots available
+2025-12-28T14:11:39.397Z - LOG: Step 9: Creating booking...
+2025-12-28T14:11:39.477Z - LOG: Step 10: Booking created: 69513a9bf6575d13a82a7102
+2025-12-28T14:11:39.477Z - LOG: Step 11: Creating Razorpay order...
+2025-12-28T14:11:39.477Z - LOG: Amount: 6600 Price: 66 Slots: 1
+2025-12-28T14:11:39.477Z - LOG: Razorpay options: [object Object]
+2025-12-28T14:11:39.782Z - LOG: Step 12: Razorpay order created: order_Rx3m6UWeifIWKa
+2025-12-28T14:11:39.782Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-28T14:11:39.845Z - LOG: Step 14: PaymentTransaction created
+2025-12-28T14:11:39.846Z - LOG: Step 15: Sending response...
+2025-12-28T14:11:41.850Z - LOG: === PAYMENT VERIFICATION START ===
+2025-12-28T14:11:41.850Z - LOG: Request body: [object Object]
+2025-12-28T14:11:41.850Z - LOG: Using mock payment verification
+2025-12-28T14:11:41.850Z - LOG: Finding PaymentTransaction with razorpayOrderId: order_Rx3m6UWeifIWKa
+2025-12-28T14:11:41.970Z - LOG: PaymentTransaction found: 69513a9bf6575d13a82a7104
+2025-12-28T14:11:41.970Z - LOG: Updating payment status...
+2025-12-28T14:11:42.036Z - LOG: Finding booking: 69513a9bf6575d13a82a7102
+2025-12-28T14:11:42.182Z - LOG: Booking updated to active
+2025-12-28T14:11:42.182Z - LOG: Updating parking slots...
+2025-12-28T14:11:42.313Z - LOG: Parking slots updated
+2025-12-28T14:11:42.313Z - LOG: === PAYMENT VERIFICATION SUCCESS ===
+2025-12-28T14:11:57.605Z - ERROR: Dashboard error: StrictPopulateError: Cannot populate path `payment` because it is not in your schema. Set the `strictPopulate` option to false to override.
+2025-12-28T14:14:37.797Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com[0m
+2025-12-28T14:14:37.928Z - LOG: Server running on port 5000
+2025-12-28T14:14:38.999Z - LOG: MongoDB connected
+2025-12-28T14:18:08.414Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:18:08.414Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:18:08.469Z - LOG: Found parkings for owner: 3
+2025-12-28T14:18:08.470Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:18:08.583Z - LOG: Found bookings: 11
+2025-12-28T14:18:08.584Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:18:08.641Z - LOG: Found payments: 0
+2025-12-28T14:18:08.641Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:18:08.642Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:18:08.878Z - LOG: Found bookings: 11
+2025-12-28T14:18:08.879Z - LOG: Slots - Total: 25 Booked: 11 Available: 14
+2025-12-28T14:18:08.946Z - LOG: Found payments: 1
+2025-12-28T14:18:08.947Z - LOG: Earnings - Total: 66 Today: 66
+2025-12-28T14:18:08.947Z - LOG: Processing parking: GSRTC
+2025-12-28T14:18:09.072Z - LOG: Found bookings: 9
+2025-12-28T14:18:09.072Z - LOG: Slots - Total: 36 Booked: 9 Available: 27
+2025-12-28T14:18:09.122Z - LOG: Found payments: 2
+2025-12-28T14:18:09.122Z - LOG: Earnings - Total: 738 Today: 738
+2025-12-28T14:18:09.122Z - LOG: Final totals - Total Earnings: 804 Today Earnings: 804
+2025-12-28T14:18:09.123Z - LOG: Parking details count: 3
+2025-12-28T14:18:09.123Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-28T14:18:56.864Z - LOG: Request body: [object Object]
+2025-12-28T14:18:56.865Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-28T14:18:56.865Z - LOG: Step 1: Finding parking...
+2025-12-28T14:18:56.920Z - LOG: Step 2: Parking found: GSRTC
+2025-12-28T14:18:56.920Z - LOG: Step 3: Finding user...
+2025-12-28T14:18:56.980Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-28T14:18:56.980Z - LOG: Step 5: Updating user details...
+2025-12-28T14:18:57.045Z - LOG: Step 6: User updated
+2025-12-28T14:18:57.046Z - LOG: Step 7: Checking availability...
+2025-12-28T14:18:57.115Z - LOG: Available slots: 36 Booked slots: 9 Requested slots: 10
+2025-12-28T14:18:57.115Z - LOG: Step 8: Slots available
+2025-12-28T14:18:57.115Z - LOG: Step 9: Creating booking...
+2025-12-28T14:18:57.186Z - LOG: Step 10: Booking created: 69513c5193d55ef416bed385
+2025-12-28T14:18:57.186Z - LOG: Step 11: Creating Razorpay order...
+2025-12-28T14:18:57.186Z - LOG: Amount: 369000 Price: 369 Slots: 10
+2025-12-28T14:18:57.187Z - LOG: Razorpay options: [object Object]
+2025-12-28T14:18:57.447Z - LOG: Step 12: Razorpay order created: order_Rx3toEoL20X4c9
+2025-12-28T14:18:57.447Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-28T14:18:57.503Z - LOG: Step 14: PaymentTransaction created
+2025-12-28T14:18:57.503Z - LOG: Step 15: Sending response...
+2025-12-28T14:19:00.982Z - LOG: === PAYMENT VERIFICATION START ===
+2025-12-28T14:19:00.982Z - LOG: Request body: [object Object]
+2025-12-28T14:19:00.982Z - LOG: Using mock payment verification
+2025-12-28T14:19:00.983Z - LOG: Finding PaymentTransaction with razorpayOrderId: order_Rx3toEoL20X4c9
+2025-12-28T14:19:01.107Z - LOG: PaymentTransaction found: 69513c5193d55ef416bed387
+2025-12-28T14:19:01.107Z - LOG: Updating payment status...
+2025-12-28T14:19:01.169Z - LOG: Finding booking: 69513c5193d55ef416bed385
+2025-12-28T14:19:01.279Z - LOG: Booking updated to active
+2025-12-28T14:19:01.279Z - LOG: Updating parking slots...
+2025-12-28T14:19:01.393Z - LOG: Parking slots updated
+2025-12-28T14:19:01.393Z - LOG: === PAYMENT VERIFICATION SUCCESS ===
+2025-12-28T14:19:19.522Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:19:19.522Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:19:19.580Z - LOG: Found parkings for owner: 3
+2025-12-28T14:19:19.580Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:19:19.685Z - LOG: Found bookings: 11
+2025-12-28T14:19:19.686Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:19:19.740Z - LOG: Found payments: 0
+2025-12-28T14:19:19.740Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:19:19.740Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:19:19.840Z - LOG: Found bookings: 11
+2025-12-28T14:19:19.840Z - LOG: Slots - Total: 25 Booked: 11 Available: 14
+2025-12-28T14:19:19.909Z - LOG: Found payments: 1
+2025-12-28T14:19:19.910Z - LOG: Earnings - Total: 66 Today: 66
+2025-12-28T14:19:19.910Z - LOG: Processing parking: GSRTC
+2025-12-28T14:19:20.019Z - LOG: Found bookings: 10
+2025-12-28T14:19:20.019Z - LOG: Slots - Total: 36 Booked: 19 Available: 17
+2025-12-28T14:19:20.143Z - LOG: Found payments: 3
+2025-12-28T14:19:20.144Z - LOG: Earnings - Total: 4428 Today: 4428
+2025-12-28T14:19:20.144Z - LOG: Final totals - Total Earnings: 4494 Today Earnings: 4494
+2025-12-28T14:19:20.144Z - LOG: Parking details count: 3
+2025-12-28T14:19:20.144Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-28T14:19:27.534Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:19:27.534Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:19:27.600Z - LOG: Found parkings for owner: 3
+2025-12-28T14:19:27.600Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:19:27.725Z - LOG: Found bookings: 11
+2025-12-28T14:19:27.725Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:19:27.785Z - LOG: Found payments: 0
+2025-12-28T14:19:27.785Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:19:27.786Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:19:27.905Z - LOG: Found bookings: 11
+2025-12-28T14:19:27.906Z - LOG: Slots - Total: 25 Booked: 11 Available: 14
+2025-12-28T14:19:27.965Z - LOG: Found payments: 1
+2025-12-28T14:19:27.966Z - LOG: Earnings - Total: 66 Today: 66
+2025-12-28T14:19:27.966Z - LOG: Processing parking: GSRTC
+2025-12-28T14:19:28.088Z - LOG: Found bookings: 10
+2025-12-28T14:19:28.089Z - LOG: Slots - Total: 36 Booked: 19 Available: 17
+2025-12-28T14:19:28.145Z - LOG: Found payments: 3
+2025-12-28T14:19:28.145Z - LOG: Earnings - Total: 4428 Today: 4428
+2025-12-28T14:19:28.146Z - LOG: Final totals - Total Earnings: 4494 Today Earnings: 4494
+2025-12-28T14:19:28.146Z - LOG: Parking details count: 3
+2025-12-28T14:19:28.146Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-28T14:19:28.527Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:19:28.527Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:19:28.599Z - LOG: Found parkings for owner: 3
+2025-12-28T14:19:28.599Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:19:28.682Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:19:28.683Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:19:28.699Z - LOG: Found bookings: 11
+2025-12-28T14:19:28.699Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:19:28.739Z - LOG: Found parkings for owner: 3
+2025-12-28T14:19:28.739Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:19:28.762Z - LOG: Found payments: 0
+2025-12-28T14:19:28.762Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:19:28.763Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:19:28.803Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:19:28.803Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:19:28.849Z - LOG: Found bookings: 11
+2025-12-28T14:19:28.850Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:19:28.859Z - LOG: Found parkings for owner: 3
+2025-12-28T14:19:28.859Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:19:28.885Z - LOG: Found bookings: 11
+2025-12-28T14:19:28.885Z - LOG: Slots - Total: 25 Booked: 11 Available: 14
+2025-12-28T14:19:28.915Z - LOG: Found payments: 0
+2025-12-28T14:19:28.915Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:19:28.916Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:19:28.944Z - LOG: Found payments: 1
+2025-12-28T14:19:28.945Z - LOG: Earnings - Total: 66 Today: 66
+2025-12-28T14:19:28.945Z - LOG: Processing parking: GSRTC
+2025-12-28T14:19:28.980Z - LOG: Found bookings: 11
+2025-12-28T14:19:28.980Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:19:29.028Z - LOG: Found bookings: 11
+2025-12-28T14:19:29.028Z - LOG: Slots - Total: 25 Booked: 11 Available: 14
+2025-12-28T14:19:29.044Z - LOG: Found payments: 0
+2025-12-28T14:19:29.044Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:19:29.044Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:19:29.065Z - LOG: Found bookings: 10
+2025-12-28T14:19:29.065Z - LOG: Slots - Total: 36 Booked: 19 Available: 17
+2025-12-28T14:19:29.094Z - LOG: Found payments: 1
+2025-12-28T14:19:29.094Z - LOG: Earnings - Total: 66 Today: 66
+2025-12-28T14:19:29.095Z - LOG: Processing parking: GSRTC
+2025-12-28T14:19:29.124Z - LOG: Found payments: 3
+2025-12-28T14:19:29.125Z - LOG: Earnings - Total: 4428 Today: 4428
+2025-12-28T14:19:29.125Z - LOG: Final totals - Total Earnings: 4494 Today Earnings: 4494
+2025-12-28T14:19:29.126Z - LOG: Parking details count: 3
+2025-12-28T14:19:29.127Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-28T14:19:29.168Z - LOG: Found bookings: 11
+2025-12-28T14:19:29.168Z - LOG: Slots - Total: 25 Booked: 11 Available: 14
+2025-12-28T14:19:29.198Z - LOG: Found bookings: 10
+2025-12-28T14:19:29.199Z - LOG: Slots - Total: 36 Booked: 19 Available: 17
+2025-12-28T14:19:29.240Z - LOG: Found payments: 1
+2025-12-28T14:19:29.241Z - LOG: Earnings - Total: 66 Today: 66
+2025-12-28T14:19:29.241Z - LOG: Processing parking: GSRTC
+2025-12-28T14:19:29.262Z - LOG: Found payments: 3
+2025-12-28T14:19:29.262Z - LOG: Earnings - Total: 4428 Today: 4428
+2025-12-28T14:19:29.262Z - LOG: Final totals - Total Earnings: 4494 Today Earnings: 4494
+2025-12-28T14:19:29.262Z - LOG: Parking details count: 3
+2025-12-28T14:19:29.263Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-28T14:19:29.370Z - LOG: Found bookings: 10
+2025-12-28T14:19:29.370Z - LOG: Slots - Total: 36 Booked: 19 Available: 17
+2025-12-28T14:19:29.424Z - LOG: Found payments: 3
+2025-12-28T14:19:29.424Z - LOG: Earnings - Total: 4428 Today: 4428
+2025-12-28T14:19:29.425Z - LOG: Final totals - Total Earnings: 4494 Today Earnings: 4494
+2025-12-28T14:19:29.425Z - LOG: Parking details count: 3
+2025-12-28T14:19:29.425Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-28T14:19:59.356Z - LOG: Request body: [object Object]
+2025-12-28T14:19:59.357Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-28T14:19:59.357Z - LOG: Step 1: Finding parking...
+2025-12-28T14:19:59.409Z - LOG: Step 2: Parking found: Aayeduc hostile 
+2025-12-28T14:19:59.409Z - LOG: Step 3: Finding user...
+2025-12-28T14:19:59.467Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-28T14:19:59.467Z - LOG: Step 5: Updating user details...
+2025-12-28T14:19:59.522Z - LOG: Step 6: User updated
+2025-12-28T14:19:59.522Z - LOG: Step 7: Checking availability...
+2025-12-28T14:19:59.579Z - LOG: Available slots: 25 Booked slots: 11 Requested slots: 10
+2025-12-28T14:19:59.581Z - LOG: Step 8: Slots available
+2025-12-28T14:19:59.581Z - LOG: Step 9: Creating booking...
+2025-12-28T14:19:59.647Z - LOG: Step 10: Booking created: 69513c8f93d55ef416bed3cc
+2025-12-28T14:19:59.647Z - LOG: Step 11: Creating Razorpay order...
+2025-12-28T14:19:59.647Z - LOG: Amount: 66000 Price: 66 Slots: 10
+2025-12-28T14:19:59.647Z - LOG: Razorpay options: [object Object]
+2025-12-28T14:19:59.904Z - LOG: Step 12: Razorpay order created: order_Rx3uuPfYNWEhzP
+2025-12-28T14:19:59.904Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-28T14:19:59.994Z - LOG: Step 14: PaymentTransaction created
+2025-12-28T14:19:59.998Z - LOG: Step 15: Sending response...
+2025-12-28T14:20:01.298Z - LOG: === PAYMENT VERIFICATION START ===
+2025-12-28T14:20:01.298Z - LOG: Request body: [object Object]
+2025-12-28T14:20:01.298Z - LOG: Using mock payment verification
+2025-12-28T14:20:01.298Z - LOG: Finding PaymentTransaction with razorpayOrderId: order_Rx3uuPfYNWEhzP
+2025-12-28T14:20:01.434Z - LOG: PaymentTransaction found: 69513c8f93d55ef416bed3ce
+2025-12-28T14:20:01.434Z - LOG: Updating payment status...
+2025-12-28T14:20:01.498Z - LOG: Finding booking: 69513c8f93d55ef416bed3cc
+2025-12-28T14:20:01.617Z - LOG: Booking updated to active
+2025-12-28T14:20:01.618Z - LOG: Updating parking slots...
+2025-12-28T14:20:01.744Z - LOG: Parking slots updated
+2025-12-28T14:20:01.745Z - LOG: === PAYMENT VERIFICATION SUCCESS ===
+2025-12-28T14:20:12.564Z - LOG: === OWNER DASHBOARD START ===
+2025-12-28T14:20:12.564Z - LOG: Owner ID: 694bf2a73391d05fcc5db377
+2025-12-28T14:20:12.623Z - LOG: Found parkings for owner: 3
+2025-12-28T14:20:12.623Z - LOG: Processing parking: Gayatri mandir 
+2025-12-28T14:20:12.744Z - LOG: Found bookings: 11
+2025-12-28T14:20:12.745Z - LOG: Slots - Total: 50 Booked: 21 Available: 29
+2025-12-28T14:20:12.813Z - LOG: Found payments: 0
+2025-12-28T14:20:12.813Z - LOG: Earnings - Total: 0 Today: 0
+2025-12-28T14:20:12.813Z - LOG: Processing parking: Aayeduc hostile 
+2025-12-28T14:20:12.930Z - LOG: Found bookings: 12
+2025-12-28T14:20:12.931Z - LOG: Slots - Total: 25 Booked: 21 Available: 4
+2025-12-28T14:20:12.998Z - LOG: Found payments: 2
+2025-12-28T14:20:12.998Z - LOG: Earnings - Total: 726 Today: 726
+2025-12-28T14:20:12.999Z - LOG: Processing parking: GSRTC
+2025-12-28T14:20:13.124Z - LOG: Found bookings: 10
+2025-12-28T14:20:13.124Z - LOG: Slots - Total: 36 Booked: 19 Available: 17
+2025-12-28T14:20:13.179Z - LOG: Found payments: 3
+2025-12-28T14:20:13.179Z - LOG: Earnings - Total: 4428 Today: 4428
+2025-12-28T14:20:13.179Z - LOG: Final totals - Total Earnings: 5154 Today Earnings: 5154
+2025-12-28T14:20:13.180Z - LOG: Parking details count: 3
+2025-12-28T14:20:13.180Z - LOG: === OWNER DASHBOARD SUCCESS ===
