@@ -21,9 +21,32 @@ router.post('/add', auth, roleBased(['owner']), async (req, res) => {
 // List parking (public)
 router.get('/', async (req, res) => {
   try {
+    const Booking = require('../models/Booking');
+    
+    // Get all parkings
     const parkings = await ParkingLocation.find().populate('owner', 'name');
-    res.json(parkings);
+    
+    // Calculate available slots for each parking
+    const parkingWithSlots = await Promise.all(
+      parkings.map(async (parking) => {
+        const activeBookings = await Booking.find({ 
+          parking: parking._id, 
+          status: 'active' 
+        });
+        const bookedSlots = activeBookings.reduce((sum, b) => sum + (b.slots || 1), 0);
+        const availableSlots = parking.totalSlots - bookedSlots;
+        
+        return {
+          ...parking.toObject(),
+          availableSlots,
+          bookedSlots
+        };
+      })
+    );
+    
+    res.json(parkingWithSlots);
   } catch (err) {
+    console.error('Parking list error:', err);
     res.status(500).json({ msg: 'Server error' });
   }
 });

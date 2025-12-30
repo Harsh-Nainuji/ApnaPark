@@ -46,6 +46,9 @@ app.use('/api/auth', require('./routes/auth'));
 app.use('/api/parking', require('./routes/parking'));
 app.use('/api/booking', require('./routes/booking'));
 app.use('/api/owner', require('./routes/owner'));
+// New Routes
+app.use('/api/notifications', require('./routes/notifications'));
+app.use('/api/updates', require('./routes/updates'));
 
 // Basic route
 app.get('/', (req, res) => res.send('ApnaPark Backend'));

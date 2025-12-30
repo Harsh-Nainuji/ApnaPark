@@ -61,4 +61,32 @@ router.get('/me', auth, async (req, res) => {
   }
 });
 
+// Update user profile
+router.put('/profile', auth, async (req, res) => {
+  const { fullName, mobile, license, rc, address, aadhaar } = req.body;
+  try {
+    let user;
+    if (req.user.role === 'owner') {
+      user = await Owner.findById(req.user.id);
+    } else {
+      user = await User.findById(req.user.id);
+    }
+
+    if (!user) return res.status(404).json({ msg: 'User not found' });
+
+    if (fullName) user.fullName = fullName;
+    if (mobile) user.mobile = mobile;
+    if (license) user.license = license;
+    if (rc) user.rc = rc;
+    if (address) user.address = address;
+    if (aadhaar) user.aadhaar = aadhaar;
+
+    await user.save();
+    res.json(user);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ msg: 'Server error' });
+  }
+});
+
 module.exports = router;

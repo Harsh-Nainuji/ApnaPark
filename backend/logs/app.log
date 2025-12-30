@@ -396,3 +396,46 @@
 2025-12-28T14:20:13.179Z - LOG: Final totals - Total Earnings: 5154 Today Earnings: 5154
 2025-12-28T14:20:13.180Z - LOG: Parking details count: 3
 2025-12-28T14:20:13.180Z - LOG: === OWNER DASHBOARD SUCCESS ===
+2025-12-29T04:56:07.152Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops[0m
+2025-12-29T04:56:07.345Z - LOG: Server running on port 5000
+2025-12-29T04:56:08.157Z - LOG: MongoDB connected
+2025-12-29T05:01:15.903Z - LOG: Request body: [object Object]
+2025-12-29T05:01:15.904Z - LOG: User ID: 694ccb854d325f8a878bb2f3
+2025-12-29T05:01:15.905Z - LOG: Step 1: Finding parking...
+2025-12-29T05:01:15.975Z - LOG: Step 2: Parking found: Aayeduc hostile 
+2025-12-29T05:01:15.975Z - LOG: Step 3: Finding user...
+2025-12-29T05:01:16.029Z - LOG: Step 4: User found: nainujiharsh@gmail.com
+2025-12-29T05:01:16.030Z - LOG: Step 5: Updating user details...
+2025-12-29T05:01:16.105Z - LOG: Step 6: User updated
+2025-12-29T05:01:16.105Z - LOG: Step 7: Checking availability...
+2025-12-29T05:01:16.166Z - LOG: Available slots: 25 Booked slots: 21 Requested slots: 1
+2025-12-29T05:01:16.166Z - LOG: Step 8: Slots available
+2025-12-29T05:01:16.167Z - LOG: Step 9: Creating booking...
+2025-12-29T05:01:16.223Z - LOG: Step 10: Booking created: 69520b1cb7058a1a69b88981
+2025-12-29T05:01:16.223Z - LOG: Step 11: Creating Razorpay order...
+2025-12-29T05:01:16.224Z - LOG: Amount: 6600 Price: 66 Slots: 1
+2025-12-29T05:01:16.224Z - LOG: Razorpay options: [object Object]
+2025-12-29T05:01:17.170Z - LOG: Step 12: Razorpay order created: order_RxIvrLTPcb8xXZ
+2025-12-29T05:01:17.170Z - LOG: Step 13: Creating PaymentTransaction...
+2025-12-29T05:01:17.230Z - LOG: Step 14: PaymentTransaction created
+2025-12-29T05:01:17.231Z - LOG: Step 15: Sending response...
+2025-12-29T05:01:18.881Z - LOG: === PAYMENT VERIFICATION START ===
+2025-12-29T05:01:18.881Z - LOG: Request body: [object Object]
+2025-12-29T05:01:18.881Z - LOG: Using mock payment verification
+2025-12-29T05:01:18.882Z - LOG: Finding PaymentTransaction with razorpayOrderId: order_RxIvrLTPcb8xXZ
+2025-12-29T05:01:18.987Z - LOG: PaymentTransaction found: 69520b1db7058a1a69b88983
+2025-12-29T05:01:18.988Z - LOG: Updating payment status...
+2025-12-29T05:01:19.050Z - LOG: Finding booking: 69520b1cb7058a1a69b88981
+2025-12-29T05:01:19.157Z - LOG: Booking updated to active
+2025-12-29T05:01:19.157Z - LOG: Updating parking slots...
+2025-12-29T05:01:19.280Z - LOG: Parking slots updated
+2025-12-29T05:01:19.280Z - LOG: === PAYMENT VERIFICATION SUCCESS ===
+2025-12-29T05:05:27.032Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: ⚙️  write to custom object with { processEnv: myObject }[0m
+2025-12-29T05:05:27.259Z - LOG: Server running on port 5000
+2025-12-29T05:05:28.165Z - LOG: MongoDB connected
+2025-12-29T05:15:49.908Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops[0m
+2025-12-29T05:15:50.040Z - LOG: Server running on port 5000
+2025-12-29T05:15:50.952Z - LOG: MongoDB connected
+2025-12-30T06:24:16.048Z - LOG: [dotenv@17.2.3] injecting env (5) from .env [2m-- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit[0m
+2025-12-30T06:24:16.139Z - LOG: Server running on port 5000
+2025-12-30T06:24:21.181Z - LOG: MongoDB connected
